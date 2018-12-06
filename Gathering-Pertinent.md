@@ -481,7 +481,7 @@ The Gold Series Supply Package gives you everything you need to get started.
 
 ## •	Training CD-Rom & Technical Manual:
 
-                The instructional CD-ROM and technical manual can help guide you through setup and operation of your 990 System.
+The instructional CD-ROM and technical manual can help guide you through setup and operation of your 990 System.
 
 ## •	Information:
 
@@ -600,32 +600,8 @@ https://www.youtube.com/watch?v=jLtKqMwPa1k
 ![22](https://user-images.githubusercontent.com/42497177/49583342-b23bfe00-f90c-11e8-9e69-a01f957e8378.PNG)
 
 
-## 7.OBSERVATIONS
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## 8.COST ESTIMATION
+## 7.COST ESTIMATION
 4000-5000
 
 
