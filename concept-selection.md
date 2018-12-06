@@ -26,3 +26,9 @@ CONCEPT 4
 ### The Best Concept selected is Design Idea 2
 
 ### Justifications:
+|__design idea no__|__Objective__|__score given__|__justification__|
+|------------------|-------------|---------------|-----------------|
+| 1 | print single pattern | -7 | it requires complex working system |
+|   | easily operated | -8 | As the design is technically modified it is complex to use |
+|   | safety | -8 | Safety is quiet less due to the presence of rollers |
+
