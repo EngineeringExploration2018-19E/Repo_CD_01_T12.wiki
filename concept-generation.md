@@ -18,4 +18,6 @@ Design a cylinder-o-bot which print a multi-colour and single pattern on cylindr
 |2| material | material |
 |3| data | data |
 
+: Write the glass box representation of the above system
+
 
