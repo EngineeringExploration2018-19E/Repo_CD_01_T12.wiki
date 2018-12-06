@@ -8,7 +8,7 @@
 ## NEED STATEMENT:
 Styles and pattern like flower vase,bottle,glass etc. are to be created on cylindrical object.there is need for a mavhine which automates the process.
 
-                                                              INTRODUCTION
+ ## INTRODUCTION:                                                             
 
 Knowing how to sketch and interpret multi-views is an important skill for any engineer. In this activity, we will develop our ability to see and sketch objects as a series of related two-dimensional views.
 
@@ -20,13 +20,14 @@ The next industrial revolution is all about personal fabrication, and it’s hap
 
 
 
-1.INFORMATION SOURCES
-•	Model 810
+## 1.INFORMATION SOURCES
+## •	Model 810
 
 Designed for printing all types of flat & cylindrical products, the Model 810 series is a reliable clamshell type printer with expanded controls.
 
   fig1:printing machine of model 810
-•	Description
+
+## •	Description
 First Place in the Screen Graphics Golden Image Award
 English Data Sheet | Spanish Data Sheet
 The Model 810 is the heart of all Systematic Automation screen printers. This semi-automatic clamshell printer has a production rate of up to 3,600 cycles per hour, and features a control panel for easy operator access to adjustable parameters.
@@ -35,51 +36,89 @@ The Model 810 can be run in automatic or single cycle mode.
 The Model 810 operation can not get any simpler to learn. The machine design remains essentially unchanged in its over 30 years of production. Over this period the Model 810 has become the industry standard for ad specialty, plastics, medical, glassware, ceramics, electronics, and many other applications.
 
 •	Engineering Features
+
 •	Machine tool quality and durability.
+
 •	Capability to print flat & cylindrical products.
+
 •	User friendly control panel.
+
 •	Stainless steel air cylinders.
+
 •	Aluminum tooling plate base ground flat withing +/- .001″ (.025mm).
+
 •	Hardened ground and polished shafts with linear ball bearings rated at over 300 million cycles.
+
 •	100% air operational.
+
 •	Pneumatic systems cannot overload or burn out.
+
 •	Carriage closes with minimal force for operator safety.
+
 •	Variable stroke length.
+
 •	Universal screen mount.
+
 •	Rear screen frame holder is hinged providing quick access to inside of screen and squeegee.
+
 •	Easily removable squeegee/flood bar assembly.
+
 •	Smooth, quiet operation.
 
 •	Standard Features
+
 •	Heavy-duty X-Y and angular microadjust table.
+
 •	Heavy-duty welded steel base with casters and tote bins.
+
 •	Squeegee holder.
+
 •	Flood bar.
+
 •	Independent squeegee/flood bar micro height adjustment.
+
 •	1/2″ (12mm) thick tooling plate for X-Y table ground flat to +/- .001″ (.025mm).
+
 •	Foot pedal cycle start.
+
 •	Stroke counter.
+
 •	Control Panel
+
 •	Emergency stop
+
 •	Stroke speed
+
 •	Flood speed
+
 •	Print/flood, Flood/print switch
+
 •	Push-button cycle start
+
 •	Dwell time increase/decrease
+
 •	Semi-automatic/automatic mode selector switch
 
 •	Options
+
 •	Cylindrical printing capability.
+
 •	Three precision dial indicators mounted on X, Y and angular micro adjustable table.
+
 •	Off contact precision dial indicator.
+
 •	Dual print head for precise squeegee pressure for images 16” (406 mm) or wider.
+
 •	Adjustable squeegee angle.
+
 •	Control panel swivel arm.
+
 •	Vacuum table (+/-.001″ flatness per linear foot).
+
 •	Automatic Ink Dispenser.
 
 
-•	Model F1-DC
+## •	Model F1-DC
 The Model F1 series machines are known in the industry as “The most versatile screen printing machine ever made”. Brilliantly simple. Easy to operate. And versatile. This is a machine you will be proud to bring to your shop floor.
 
 
