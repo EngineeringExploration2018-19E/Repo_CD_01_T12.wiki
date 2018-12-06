@@ -20,3 +20,5 @@ CONCEPT 4
 | easily operted | 8 |
 | safety | 8 |
 
+### PUGH Chart
+
