@@ -10,4 +10,7 @@ CONCEPT 3
 ![case3](https://user-images.githubusercontent.com/42599109/49609569-e7565800-f9c1-11e8-8032-d780cad2238c.png)
 
 CONCEPT 4
+![case4](https://user-images.githubusercontent.com/42599109/49610321-45843a80-f9c4-11e8-8efb-4ca23855a850.png)
+
+### Assign weightage for the stated Objectives
 
