@@ -20,4 +20,8 @@ Design a cylinder-o-bot which print a multi-colour and single pattern on cylindr
 
 : Write the glass box representation of the above system
 
+![glass box](https://user-images.githubusercontent.com/42599109/49606464-7317b680-f9b9-11e8-8584-0dce5b930698.png)
 
+|__function__|__mean1__|__mean2__|__mean3__|__mean4__|
+|------------|---------|---------|---------|---------|
+| printing the object | Marker and colour pens | paints | Printing pressers | Roller print process |
