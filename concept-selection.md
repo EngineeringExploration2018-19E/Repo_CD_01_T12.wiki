@@ -22,4 +22,7 @@ CONCEPT 4
 
 ### PUGH Chart
 
+![pugh chart](https://user-images.githubusercontent.com/42599109/49610664-423d7e80-f9c5-11e8-98b5-2bba7f2ec81e.png)
+### The Best Concept selected is Design Idea 2
 
+### Justifications:
