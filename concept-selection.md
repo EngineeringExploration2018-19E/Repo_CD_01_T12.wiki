@@ -31,4 +31,9 @@ CONCEPT 4
 | 1 | print single pattern | -7 | it requires complex working system |
 |   | easily operated | -8 | As the design is technically modified it is complex to use |
 |   | safety | -8 | Safety is quiet less due to the presence of rollers |
-
+| 2 | print single pattern | +14 | as a single holder is used to fit the marker |
+|  |  easily operated | +16 | As the components are so easy to use |
+|  | safety | +8 | As marker Is used as a makerbot it is easy and safe |
+| 4 | print single pattern | +7 | Printing system is more simpler as it prints single pattern |
+|  | easily operated | -8 | as this working and maintanence is high |
+|  | safety | -8 | higher markers leads to higher risks |
