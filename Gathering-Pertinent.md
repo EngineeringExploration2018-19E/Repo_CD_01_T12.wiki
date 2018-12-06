@@ -414,13 +414,21 @@ Systematic Automation offers a servo driven unloader for collapsible koozies whi
 
 ## 2.solutions
 	Cylinder-o-bot is used to print on products in large in manufacturing sectors 
+
 	It is used to create patterns on pillars 
+
 	Stainless steel kegs
+
 	Printing on tubes
+
 	Printing on jars and mugs
+
 	Patterns on glass wares
+
 	Printing on molded plastic models
+
 	Printing on cosmetic container 
+
 	Printing on ceramics
 
 
@@ -505,23 +513,7 @@ Fig8:various designs on cylinderical objects
 5.
 
 
-Sl. 
-No. 	
-Components or Parts used	
-Mechanism/working 
-Principle Identified	
-Links 
-				
-	Electronics 	Mechanical  		
-1 	 Stepper
- motors	 Refer fig10 and fig11	https://youtu.be/eyqwLiowZiU
-2 	Arduino	 Refer fig 12 and fig 13	https://youtu.be/4dXC9XrZT1Q
-3 	Servo
- motor	 Refer fig14 and fig15	https://youtu.be/hg3TIFIxWCo
-4 	Power
-supply	Refer fig16 and fig17	https://youtu.be/GpjCYfyNwdA
-5	                    Drivers	Refer fig18 and fig19	https://youtu.be/wCu9W9xNwtI
-
+ 
 
   
                           Fig10                                                                   Fig11
