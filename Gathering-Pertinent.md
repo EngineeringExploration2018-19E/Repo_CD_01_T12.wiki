@@ -508,7 +508,11 @@ The Gold Series Supply Package gives you everything you need to get started.
 ![13](https://user-images.githubusercontent.com/42497177/49583327-af410d80-f90c-11e8-9c0d-1404594dd7c6.PNG)
 
 
-![16](https://user-images.githubusercontent.com/42497177/49583334-b0723a80-f90c-11e8-8d10-f1e4c7eb5333.PNG)
+  ![14](https://user-images.githubusercontent.com/42497177/49583329-afd9a400-f90c-11e8-8d9b-7f73f09a767b.PNG)
+
+![15](https://user-images.githubusercontent.com/42497177/49583332-b0723a80-f90c-11e8-8066-4f121f43f6cd.PNG)
+
+
 
 
 
@@ -532,10 +536,7 @@ The bottle printer machine is an automatic machine which automatically adjusts t
 You tube link:
 https://www.directcolorsystems.com
 
-  ![14](https://user-images.githubusercontent.com/42497177/49583329-afd9a400-f90c-11e8-8d9b-7f73f09a767b.PNG)
-
-![15](https://user-images.githubusercontent.com/42497177/49583332-b0723a80-f90c-11e8-8066-4f121f43f6cd.PNG)
-
+![16](https://user-images.githubusercontent.com/42497177/49583334-b0723a80-f90c-11e8-8d10-f1e4c7eb5333.PNG)
  
 •	Cylindrical printing(UV)
 This is a multifunction device which is capable to print on metal,wood,glass,acrylic.It is easy to handle and it also has high speed imaging.It has an optional rotatory attachment.
