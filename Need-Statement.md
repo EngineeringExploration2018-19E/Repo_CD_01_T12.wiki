@@ -1,1 +1,1 @@
-Styles and patterns like flowers vase, bottle, glass,etc are to be created on cylindrical objects. There is a need for machine that automates the process.
+## Styles and patterns like flowers vase, bottle, glass,etc are to be created on cylindrical objects. There is a need for machine that automates the process.
