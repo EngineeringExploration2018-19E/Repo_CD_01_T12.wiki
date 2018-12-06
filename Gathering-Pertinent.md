@@ -25,7 +25,7 @@ The next industrial revolution is all about personal fabrication, and it’s hap
 
 Designed for printing all types of flat & cylindrical products, the Model 810 series is a reliable clamshell type printer with expanded controls.
 
-  fig1:printing machine of model 810
+![printing](https://user-images.githubusercontent.com/42497177/49583042-c29fa900-f90b-11e8-8e75-0fb22e74f952.PNG)  
 
 ## •	Description
 First Place in the Screen Graphics Golden Image Award
@@ -167,7 +167,8 @@ Hardened ground and polished shafts with linear ball bearings ¬rated at over 30
 
 The Harmonic Lift Table printer lifts the product to the screen, which remains in a fixed position. The HLT adapts to a variety of substrates, flat and cylindrical.Ideal for large format products.
 
-     fig2:printing machine of model HLT
+     
+ ![2](https://user-images.githubusercontent.com/42497177/49583037-c16e7c00-f90b-11e8-9171-f3566004b88c.PNG)
 
 •	Description
 
@@ -266,8 +267,8 @@ Standard Features
 
 The Keg Screen Printer combines design simplicity, versatility and quality craftsmanship to create a system that will repeatedly get the job done.
 
-
-     fig3:printing machin of model KEG
+ 
+![3](https://user-images.githubusercontent.com/42497177/49583038-c16e7c00-f90b-11e8-8b46-7c4627aca6dd.PNG)
 
 ## •	Description
 
@@ -333,7 +334,8 @@ Built in the USA with the highest standards of materials and workmanship, exclus
 The Koozie Printer offers a servo driven unloader for collapsible koozies which removes them from the Koozie Printer and then brings them through a super efficient dryer.
 
  
-Fig4:printing machine of model koozie.
+ 
+![4](https://user-images.githubusercontent.com/42497177/49583039-c2071280-f90b-11e8-8b55-552cd4856906.PNG)
 
 ## •	Description
 
@@ -484,7 +486,8 @@ The Gold Series Supply Package gives you everything you need to get started.
  If you have a 3D Printer and get the ancillary elements (basic hardware +Arduino), you can create this ART robot.
 •	https://youtu.be/UrGMX7NNNxc
 
- FIG5: COMPONENTS USED TO MAKE SPHERE O BOT
+  
+![5](https://user-images.githubusercontent.com/42497177/49583041-c2071280-f90b-11e8-90c4-bde36df2ffde.PNG)
 
 
  fig6:showingdifferent subcomponents
