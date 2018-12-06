@@ -278,6 +278,7 @@ The Keg Screen Printer combines design simplicity, versatility and quality craft
 The Keg Screen Printer can print kegs up to 20″ (508 mm) in diameter as well as print up to four colors at the same time on one screen using our multi-color printing attachment. The print cycle of the machine is initiated by a foot pedal and can be operated in single or auto cycle mode depending on whether you are making adjustments or running full speed production.
 The machine comes with three different sizes of tooling, which make it ideal for screen printing kegs of different capacities (standard: 1.2KEG, 1.4KEG, 1.6KEG – other sizes available). You even have the option to print beer growlers & pint glasses, making this a one stop shop for printing the products in your industry. The modular design of the Keg Printer allows you to place the tooling on the printer with minimal adjustments between different sizes of kegs.
 Built in the USA with the highest standards of materials and workmanship, exclusively for the brewing industry. The Keg Screen Printer sets new standards for precision and productivity.
+
 ## Engineering Features:
 
 •	100% made in USA.
@@ -468,7 +469,8 @@ Prints on glass, metal, plastics, ceramics, acrylic and more.
 
 ## •	cylindrical Screen Printer Add-On:
 
-              Allows you to easily print on cylindrical products.
+Allows you to easily print on cylindrical products.
+
 ## •	Exposure Unit:
 
 UV exposure unit with digital display.
