@@ -1,10 +1,15 @@
-NEED STATEMENT  1:CYLINDER-O-BOT
-TEAM NUMBER:12
-GUIDE:PROF. JYOTI GADAD
-NEED STATEMENT:
-                                 Styles and pattern like flower vase,bottle,glass etc. are to be created on cylindrical object.there is need for a mavhine which automates the process.
+# NEED STATEMENT 
+##  1:CYLINDER-O-BOT
+
+## TEAM NUMBER:12
+
+## GUIDE: PROF. JYOTI GADAD
+
+## NEED STATEMENT:
+Styles and pattern like flower vase,bottle,glass etc. are to be created on cylindrical object.there is need for a mavhine which automates the process.
 
                                                               INTRODUCTION
+
 Knowing how to sketch and interpret multi-views is an important skill for any engineer. In this activity, we will develop our ability to see and sketch objects as a series of related two-dimensional views.
 
 Introduction to 3D Printing
