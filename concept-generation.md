@@ -1,6 +1,8 @@
 
 ### Problem Definition
-Design a cylinder-o-bot which print a multi-colour and single pattern on cylindrical objects which is easily operated by user, workpiece of 250ml of tin size and costs 5000/- the machine should rotate the workpiece while printing and alert the completion to user. 
+Design a Egg-o-bot Which Prints Single Pattern with single line, and easily
+operated by User, With Egg as a Workpiece Which costs 3000rs ,the machine
+should rotate the Workpiece while printing. 
  
 
 
