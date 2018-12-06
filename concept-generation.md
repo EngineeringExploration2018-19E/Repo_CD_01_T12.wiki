@@ -13,7 +13,7 @@ Design a cylinder-o-bot which print a multi-colour and single pattern on cylindr
 
 ### List the inputs, outputs of the system and represent black box model 
 |__SL.NO__|__input__|__output__|
-|----------|-----------|
+|---------|---------|----------|
 |1| energy | energy |
 |2| material | material |
 |3| data | data |
