@@ -489,60 +489,33 @@ The Gold Series Supply Package gives you everything you need to get started.
   
 ![5](https://user-images.githubusercontent.com/42497177/49583041-c2071280-f90b-11e8-90c4-bde36df2ffde.PNG)
 
-
- fig6:showingdifferent subcomponents
-
-
-
- fig7:showing 3D max printer
-
-
-
-
-
-
-
-
-
-Fig8:various designs on cylinderical objects
-
-
-
-
-
- fig9:demonstration of printing  machine
-
-
-5.
-
+ ![6](https://user-images.githubusercontent.com/42497177/49583319-ad774a00-f90c-11e8-8799-c676ad71a597.PNG)
 
  
 
-  
-                          Fig10                                                                   Fig11
-Fig10 and fig11 : showing connections and working principle of steooer motor [1]
+![7](https://user-images.githubusercontent.com/42497177/49583320-ae0fe080-f90c-11e8-97ac-f6c5bf0ade79.PNG)
 
+![8](https://user-images.githubusercontent.com/42497177/49583321-ae0fe080-f90c-11e8-8b50-e3ded38ba3a9.PNG)
 
- h /
-		fig12                                                                               fig13    
-Fig12 and fig13: representing working principle and connections of arduino
+![9](https://user-images.githubusercontent.com/42497177/49583323-aea87700-f90c-11e8-9b53-17dc0fcce9ae.PNG)
 
-  
-                            fig14                                                                                 fig15
-Fig14 and fig15: representing working principle and block diagram of servo motor [3]
+![10](https://user-images.githubusercontent.com/42497177/49583324-aea87700-f90c-11e8-9476-4f4b0b9dfbba.PNG)
 
+![11](https://user-images.githubusercontent.com/42497177/49583325-aea87700-f90c-11e8-8535-f867f65781c9.PNG)
 
+![12](https://user-images.githubusercontent.com/42497177/49583326-af410d80-f90c-11e8-97c2-2bd9211cfe25.PNG)
 
+![13](https://user-images.githubusercontent.com/42497177/49583327-af410d80-f90c-11e8-9c0d-1404594dd7c6.PNG)
 
+![14](https://user-images.githubusercontent.com/42497177/49583329-afd9a400-f90c-11e8-8d9b-7f73f09a767b.PNG)
 
+![15](https://user-images.githubusercontent.com/42497177/49583332-b0723a80-f90c-11e8-8066-4f121f43f6cd.PNG)
 
-  
-                              Fig16                                                                      fig17
-Fig16 and fig17: representing working principle of power supply [4]
+![16](https://user-images.githubusercontent.com/42497177/49583334-b0723a80-f90c-11e8-8d10-f1e4c7eb5333.PNG)
 
-  
-                               Fig18                                             fig19
-Fig18 and fig19:represents working principle and connection of drivers [5].
+![17](https://user-images.githubusercontent.com/42497177/49583336-b10ad100-f90c-11e8-8400-49a46695acb9.PNG)
+
+![18](https://user-images.githubusercontent.com/42497177/49583337-b10ad100-f90c-11e8-9077-6e0529f5ed6c.PNG)
 
 
 
@@ -636,4 +609,28 @@ REFRENCES:
 [3]https://www.electronicshub.org/servo-motors/
 [4] https://www.efxkits.us/switch-mode-power-supply-smps-works/
 [5] https://www.innerfidelity.com/content/how-headphone-dynamic-drivers-work
+
+
+
+ 
+![19](https://user-images.githubusercontent.com/42497177/49583338-b10ad100-f90c-11e8-82b9-8dce867ae0f2.PNG)
+![20](https://user-images.githubusercontent.com/42497177/49583339-b1a36780-f90c-11e8-9375-be1539f7dd14.PNG)
+![21](https://user-images.githubusercontent.com/42497177/49583340-b1a36780-f90c-11e8-9c55-4b8b4d31e018.PNG)
+![22](https://user-images.githubusercontent.com/42497177/49583342-b23bfe00-f90c-11e8-9e69-a01f957e8378.PNG)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
