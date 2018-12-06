@@ -521,31 +521,43 @@ The Gold Series Supply Package gives you everything you need to get started.
 
 
 .
-6.DIRECT SOLUTIONS
+## 6.DIRECT SOLUTIONS
 
-1.	BOTTLE  PRINT:
-•	Prints directly on round objects such as :
+## 1.	BOTTLE  PRINT:
+
+## •	Prints directly on round objects such as :
+
 •	Bottles
+
 •	Cups
+
 •	Candles
+
 •	Awards
+
 •	Canes
+
 •	Tubes
+
 •	Glasses
+
 The bottle printer machine is an automatic machine which automatically adjusts the object and can print on any color substrate. Some of the special features are unprecedented speed, good image quality, produce more product in less time(3 minutes).
+
 You tube link:
 https://www.directcolorsystems.com
 
 ![16](https://user-images.githubusercontent.com/42497177/49583334-b0723a80-f90c-11e8-8d10-f1e4c7eb5333.PNG)
  
-•	Cylindrical printing(UV)
+## •	Cylindrical printing(UV)
+
 This is a multifunction device which is capable to print on metal,wood,glass,acrylic.It is easy to handle and it also has high speed imaging.It has an optional rotatory attachment.
 You tube link:
 http://www.graphicsone.com/go_f_24
  
  ![17](https://user-images.githubusercontent.com/42497177/49583336-b10ad100-f90c-11e8-8400-49a46695acb9.PNG)
 
-•	SCREEN PRINTING:
+## •	SCREEN PRINTING:
+
 Screen printing is a printing machine technique where a mesh is used to transfer ink onto a substrate. A blade or squeegee is moved across  the screen to fill the open mesh apertures with ink and a reverse stroke causes the screen to touch the substrate. This causes the ink to wet the substrate and pattern is created.
  YOY TUBE LINK:
 http://catspitscreenprintsupplY.com
@@ -554,18 +566,24 @@ http://catspitscreenprintsupplY.com
 
  ![18](https://user-images.githubusercontent.com/42497177/49583337-b10ad100-f90c-11e8-9077-6e0529f5ed6c.PNG)
 
-4. ROTOGRAVURE PRINTING PROCESS ON CYLINDRICAL OBJECTS:
+## 4. ROTOGRAVURE PRINTING PROCESS ON CYLINDRICAL OBJECTS:
+
 Rotogravure is a type of intaglio printing process, which involves engraving the image onto  image carrier. In this process, as the object rotates, it draws excess ink onto its surface and acting as a squeegee, the doctor blade swaps the object before it contacts with the sheet, removing the excess ink.
 YOUTUBE LINK:
 
-IMAGES:
+## IMAGES:
  
 Fig 25: Rotogravure printing process
 
  
 Fig26:printing is done through rotogravure process on these objects
 
-•	APEX DIGITAL UV FLATBED PRINTER:
+![19](https://user-images.githubusercontent.com/42497177/49583338-b10ad100-f90c-11e8-82b9-8dce867ae0f2.PNG)
+
+![20](https://user-images.githubusercontent.com/42497177/49583339-b1a36780-f90c-11e8-9375-be1539f7dd14.PNG)
+
+## •	APEX DIGITAL UV FLATBED PRINTER:
+
 The digital UV flatbed printer is the latest UV machine of APEX company. This machine has  high printing speed, which can print on any material directly with UV light  irradiating during printing procedure . Images on object surface are dry fast and scratch resistance.
 YOU TUBE LINK:
 https://www.youtube.com/watch?v=jLtKqMwPa1k
@@ -573,19 +591,14 @@ https://www.youtube.com/watch?v=jLtKqMwPa1k
 
 
 
-
-Fig 27 apex printer machine
  
-Fig 28printing on cup through APEX digital flatbed UV printer
+
+![21](https://user-images.githubusercontent.com/42497177/49583340-b1a36780-f90c-11e8-9c55-4b8b4d31e018.PNG)
+
+![22](https://user-images.githubusercontent.com/42497177/49583342-b23bfe00-f90c-11e8-9e69-a01f957e8378.PNG)
 
 
-7.OBSERVATIONS
-
-
-
-
-
-
+## 7.OBSERVATIONS
 
 
 
@@ -604,11 +617,17 @@ Fig 28printing on cup through APEX digital flatbed UV printer
 
 
 
-8.COST ESTIMATION
+
+
+
+
+
+
+## 8.COST ESTIMATION
 4000-5000
 
 
-REFRENCES:
+## REFRENCES:
 [1]https://embedjournal.com/stepper-motors-introduction-and-working-principle/
 [2] http://golfinamigos.com/arduino-board-circuit-diagram/arduino-board-circuit-diagram-new-overview-of-ardunio-microcontroller-with-working-principle-and-design/
 [3]https://www.electronicshub.org/servo-motors/
@@ -618,10 +637,6 @@ REFRENCES:
 
 
  
-![19](https://user-images.githubusercontent.com/42497177/49583338-b10ad100-f90c-11e8-82b9-8dce867ae0f2.PNG)
-![20](https://user-images.githubusercontent.com/42497177/49583339-b1a36780-f90c-11e8-9375-be1539f7dd14.PNG)
-![21](https://user-images.githubusercontent.com/42497177/49583340-b1a36780-f90c-11e8-9c55-4b8b4d31e018.PNG)
-![22](https://user-images.githubusercontent.com/42497177/49583342-b23bfe00-f90c-11e8-9e69-a01f957e8378.PNG)
 
 
 
