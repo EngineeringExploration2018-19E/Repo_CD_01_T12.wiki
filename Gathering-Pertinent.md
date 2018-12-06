@@ -507,15 +507,12 @@ The Gold Series Supply Package gives you everything you need to get started.
 
 ![13](https://user-images.githubusercontent.com/42497177/49583327-af410d80-f90c-11e8-9c0d-1404594dd7c6.PNG)
 
-![14](https://user-images.githubusercontent.com/42497177/49583329-afd9a400-f90c-11e8-8d9b-7f73f09a767b.PNG)
-
-![15](https://user-images.githubusercontent.com/42497177/49583332-b0723a80-f90c-11e8-8066-4f121f43f6cd.PNG)
 
 ![16](https://user-images.githubusercontent.com/42497177/49583334-b0723a80-f90c-11e8-8d10-f1e4c7eb5333.PNG)
 
-![17](https://user-images.githubusercontent.com/42497177/49583336-b10ad100-f90c-11e8-8400-49a46695acb9.PNG)
 
-![18](https://user-images.githubusercontent.com/42497177/49583337-b10ad100-f90c-11e8-9077-6e0529f5ed6c.PNG)
+
+
 
 
 
@@ -534,21 +531,28 @@ The Gold Series Supply Package gives you everything you need to get started.
 The bottle printer machine is an automatic machine which automatically adjusts the object and can print on any color substrate. Some of the special features are unprecedented speed, good image quality, produce more product in less time(3 minutes).
 You tube link:
 https://www.directcolorsystems.com
-  
-Fig20: showing printed bottles  (plastic)     fig21:showing printed bottle(metal)
+
+  ![14](https://user-images.githubusercontent.com/42497177/49583329-afd9a400-f90c-11e8-8d9b-7f73f09a767b.PNG)
+
+![15](https://user-images.githubusercontent.com/42497177/49583332-b0723a80-f90c-11e8-8066-4f121f43f6cd.PNG)
+
+ 
 •	Cylindrical printing(UV)
 This is a multifunction device which is capable to print on metal,wood,glass,acrylic.It is easy to handle and it also has high speed imaging.It has an optional rotatory attachment.
 You tube link:
 http://www.graphicsone.com/go_f_24
  
-Fig22: printing on bottles through UV
+ ![17](https://user-images.githubusercontent.com/42497177/49583336-b10ad100-f90c-11e8-8400-49a46695acb9.PNG)
+
 •	SCREEN PRINTING:
 Screen printing is a printing machine technique where a mesh is used to transfer ink onto a substrate. A blade or squeegee is moved across  the screen to fill the open mesh apertures with ink and a reverse stroke causes the screen to touch the substrate. This causes the ink to wet the substrate and pattern is created.
  YOY TUBE LINK:
 http://catspitscreenprintsupplY.com
 
- 
-fig 23 process of printing on cylindrical objects                fig24: screening process
+
+
+ ![18](https://user-images.githubusercontent.com/42497177/49583337-b10ad100-f90c-11e8-9077-6e0529f5ed6c.PNG)
+
 4. ROTOGRAVURE PRINTING PROCESS ON CYLINDRICAL OBJECTS:
 Rotogravure is a type of intaglio printing process, which involves engraving the image onto  image carrier. In this process, as the object rotates, it draws excess ink onto its surface and acting as a squeegee, the doctor blade swaps the object before it contacts with the sheet, removing the excess ink.
 YOUTUBE LINK:
